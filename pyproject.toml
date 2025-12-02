@@ -1,3 +1,33 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "iflow-mcp_codebadger"
+version = "0.3.2"
+description = "A containerized Model Context Protocol (MCP) server providing static code analysis using Joern's Code Property Graph (CPG) technology"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [
+    { name = "Lekssays", email = "lekssays@example.com" }
+]
+dependencies = [
+    "fastmcp>=2.12.4",
+    "mcp>=1.16.0",
+    "httpx>=0.28.1",
+    "aiohttp>=3.13.2",
+    "uvicorn>=0.38.0",
+    "websockets>=15.0.1",
+    "pydantic==2.11.10",
+    "docker==7.1.0",
+    "gitpython==3.1.45",
+    "PyYAML==6.0.3"
+]
+
+[project.scripts]
+iflow-mcp_codebadger = "main:main"
+
 [tool.black]
 line-length = 88
 target-version = ['py38']

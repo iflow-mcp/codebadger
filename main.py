@@ -149,7 +149,8 @@ async def root(request):
     })
 
 
-if __name__ == "__main__":
+def main():
+    """Main entry point for the codebadger server"""
     # Run the server with HTTP transport (Streamable HTTP)
     # Get configuration
     config_data = load_config("config.yaml")
@@ -162,3 +163,7 @@ if __name__ == "__main__":
     # This enables network accessibility, multiple concurrent clients,
     # and integration with web infrastructure
     mcp.run(transport="http", host=host, port=port)
+
+
+if __name__ == "__main__":
+    main()
